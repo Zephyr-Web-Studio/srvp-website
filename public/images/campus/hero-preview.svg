@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none" role="img" aria-label="Preview illustration of academic campus courtyard">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A1D33"/>
+      <stop offset="55%" stop-color="#102B49"/>
+      <stop offset="100%" stop-color="#1C4068"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C5A059" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C5A059" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#193A5B"/>
+      <stop offset="100%" stop-color="#0D223B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1220" cy="210" r="240" fill="url(#goldGlow)"/>
+  <circle cx="1220" cy="210" r="110" fill="#C5A059" fill-opacity="0.08"/>
+  <!-- Architectural main building silhouette -->
+  <g opacity="0.92">
+    <rect x="260" y="390" width="1080" height="270" fill="#143252" stroke="#C5A059" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="640" y="290" width="320" height="370" fill="#183A5E" stroke="#C5A059" stroke-opacity="0.5" stroke-width="2"/>
+    <polygon points="620,290 800,205 980,290" fill="#0E2540" stroke="#C5A059" stroke-opacity="0.65" stroke-width="2"/>
+    <line x1="800" y1="150" x2="800" y2="205" stroke="#C5A059" stroke-width="3"/>
+    <circle cx="800" cy="148" r="6" fill="#C5A059"/>
+    <!-- Roofline trim -->
+    <rect x="245" y="378" width="1110" height="14" fill="#C5A059" fill-opacity="0.65"/>
+    <!-- Columns -->
+    <g fill="#F3F6FA" fill-opacity="0.14">
+      <rect x="678" y="330" width="18" height="330"/>
+      <rect x="742" y="330" width="18" height="330"/>
+      <rect x="840" y="330" width="18" height="330"/>
+      <rect x="904" y="330" width="18" height="330"/>
+    </g>
+    <!-- Central arch -->
+    <path d="M768 660V520C768 502.3 782.3 488 800 488C817.7 488 832 502.3 832 520V660H768Z" fill="#C5A059" fill-opacity="0.28" stroke="#C5A059" stroke-opacity="0.6" stroke-width="2"/>
+    <!-- Side wing windows -->
+    <g fill="#C5A059" fill-opacity="0.18">
+      <rect x="310" y="435" width="44" height="72" rx="3"/>
+      <rect x="382" y="435" width="44" height="72" rx="3"/>
+      <rect x="454" y="435" width="44" height="72" rx="3"/>
+      <rect x="526" y="435" width="44" height="72" rx="3"/>
+      <rect x="1030" y="435" width="44" height="72" rx="3"/>
+      <rect x="1102" y="435" width="44" height="72" rx="3"/>
+      <rect x="1174" y="435" width="44" height="72" rx="3"/>
+      <rect x="1246" y="435" width="44" height="72" rx="3"/>
+      <rect x="310" y="545" width="44" height="72" rx="3"/>
+      <rect x="382" y="545" width="44" height="72" rx="3"/>
+      <rect x="454" y="545" width="44" height="72" rx="3"/>
+      <rect x="526" y="545" width="44" height="72" rx="3"/>
+      <rect x="1030" y="545" width="44" height="72" rx="3"/>
+      <rect x="1102" y="545" width="44" height="72" rx="3"/>
+      <rect x="1174" y="545" width="44" height="72" rx="3"/>
+      <rect x="1246" y="545" width="44" height="72" rx="3"/>
+    </g>
+    <!-- Upper central crest circle -->
+    <circle cx="800" cy="365" r="32" fill="#0E2540" stroke="#C5A059" stroke-width="2" stroke-opacity="0.75"/>
+    <path d="M800 347L782 357L800 367L818 357L800 347Z" fill="#C5A059" fill-opacity="0.85"/>
+    <path d="M788 363V374C788 379 793 383 800 383C807 383 812 379 812 374V363L800 370L788 363Z" fill="#F3F6FA" fill-opacity="0.85"/>
+  </g>
+  <!-- Ground & walkway -->
+  <rect y="660" width="1600" height="240" fill="url(#lawn)"/>
+  <line x1="0" y1="660" x2="1600" y2="660" stroke="#C5A059" stroke-opacity="0.45" stroke-width="2"/>
+  <polygon points="720,660 880,660 1120,900 480,900" fill="#F3F6FA" fill-opacity="0.06"/>
+  <!-- Minimalist trees -->
+  <g fill="#0E2540" stroke="#C5A059" stroke-opacity="0.22" stroke-width="1.5">
+    <circle cx="170" cy="590" r="68"/>
+    <circle cx="215" cy="615" r="46"/>
+    <circle cx="1430" cy="590" r="68"/>
+    <circle cx="1385" cy="615" r="46"/>
+  </g>
+</svg>

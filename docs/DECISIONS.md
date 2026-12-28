@@ -1,0 +1,15 @@
+# Shri Renuka Vidya Peetha School & PU College — Decisions Register
+
+All material architectural, scope, and content decisions are recorded here.
+
+| ID | Date | Decision | Status | Notes |
+|---|---|---|---|---|
+| D-01 | 2026-12-27 | Project repository location | Approved | Created at `/Users/abhishek9835/Desktop/projects/srp-website` (separate from missing workspace path `booking_app`). |
+| D-02 | 2026-12-27 | Core framework & hosting | Approved | Next.js App Router, TypeScript (strict), Tailwind CSS, Vercel deployment. No separate backend or database. |
+| D-03 | 2026-12-27 | Language switching strategy (Deviation from PRD Sec. 7) | Approved | Owner opted to skip `next-intl`, `/en` & `/kn` locale-prefixed routing, and dual JSON dictionaries. Single-language English HTML routes are built cleanly with Noto Sans Kannada font preloaded and dedicated HTML hook slots (`#language-switcher-slot` and layout script comment) so the owner can attach a drop-in translation script at launch. **Trade-off noted:** Client-side script translation differs from reviewed static Kannada dictionaries; verify Kannada rendering accuracy, legal/official wording, and search indexing (`hreflang`) before production launch. |
+| D-04 | 2026-12-27 | Missing content & placeholder policy | Approved | Use clearly labeled `[PREVIEW]` placeholder records so layout and flows can be reviewed before real institutional data arrives. Never present placeholder text as verified fact. Missing/unverified live contact links (`tel:`, `mailto:`, WhatsApp, map embeds, social URLs) remain hidden or non-clickable until verified. |
+| D-05 | 2026-12-27 | Admissions enquiry form (FR-06 / P1) | Deferred | Contact-only admissions flow for initial release. No `POST /api/enquiry` route, no mail provider, and no PII collection. |
+| D-06 | 2026-12-27 | Conditional routes (Q06) | Approved | `/about/management`, `/about/principal-message`, `/academics/[level]`, `/faculty`, `/achievements`, and `/gallery/[slug]` are implemented as data-driven routes that gracefully hide navigation links and return 404 when no published items exist. |
+| D-07 | 2026-12-27 | Visual direction & hero (Q02, Q05) | Approved (Proposed Default) | Navy (`#102B49`), Gold (`#C5A059`), White (`#FFFFFF`), Surface (`#F3F6FA`), Text (`#1F2937`), Muted (`#475569`). Typography: Playfair Display (headings), Inter (body), Noto Sans Kannada (Kannada glyph support). Static single-image hero on homepage (no autoplay carousel). |
+| D-08 | 2026-12-27 | Third-party integrations (Q11) | Deferred | No analytics, Google Maps iframe embed, WhatsApp API, or external media storage enabled yet. Plain external link slot used once official map URL is verified. |
+| D-09 | 2026-12-27 | Notice expiry freshness | Approved Default | Notices filter by `status === "published"`, `publishedAt <= now`, and `(!expiresAt || expiresAt > now)` using `Asia/Kolkata` timezone formatting. Static-first build; manual rebuild/redeploy or approved ISR (`revalidate`) refreshes time-bounded notices without paid schedulers. |
